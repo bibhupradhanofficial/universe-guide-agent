@@ -1,0 +1,8 @@
+google-adk
+google-cloud-logging
+python-dotenv
+langchain-community
+wikipedia
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
